@@ -1,0 +1,122 @@
+{
+    "Captain": [
+      { "name": "Shanks", "rank": 1, "days": 1 },
+      { "name": "Blackbeard", "rank": 2, "days": 30 },
+      { "name": "Luffy", "rank": 3, "days": 60 },
+      { "name": "Akainu", "rank": 4, "days": 180 },
+      { "name": "Kid", "rank": 5, "days": 365 },
+      { "name": "Doflamingo", "rank": 6, "days": 730 },
+      { "name": "Moria", "rank": 7, "days": 1825 },
+      { "name": "Caribou", "rank": 8, "days": 3650 },
+      { "name": "Buggy", "rank": 9, "days": 7300 },
+      { "name": "Foxy", "rank": 10, "days": 14600 }
+    ],
+    "Swordsman": [
+      { "name": "Mihawk", "rank": 1, "days": 1 },
+      { "name": "Zoro", "rank": 2, "days": 30 },
+      { "name": "Fujitora", "rank": 3, "days": 60 },
+      { "name": "Shiryu", "rank": 4, "days": 180 },
+      { "name": "Vista", "rank": 5, "days": 365 },
+      { "name": "Denjiro", "rank": 6, "days": 730 },
+      { "name": "Cavendish", "rank": 7, "days": 1825 },
+      { "name": "Tashigi", "rank": 8, "days": 3650 },
+      { "name": "Hatchan", "rank": 9, "days": 7300 },
+      { "name": "Momo", "rank": 10, "days": 14600 }
+    ],
+    "Cook": [
+      { "name": "Sanji", "rank": 1, "days": 1 },
+      { "name": "Bonney", "rank": 2, "days": 30 },
+      { "name": "Zeff", "rank": 3, "days": 60 },
+      { "name": "Vasco Shot", "rank": 4, "days": 180 },
+      { "name": "Streusen", "rank": 5, "days": 365 },
+      { "name": "Wanze", "rank": 6, "days": 730 },
+      { "name": "Pudding", "rank": 7, "days": 1825 },
+      { "name": "Jabra", "rank": 8, "days": 3650 },
+      { "name": "Chiffon", "rank": 9, "days": 7300 },
+      { "name": "Luffy", "rank": 10, "days": 14600 }
+    ],
+    "Navigator": [
+      { "name": "Lafitte", "rank": 1, "days": 1 },
+      { "name": "Eneru", "rank": 2, "days": 30 },
+      { "name": "Nami", "rank": 3, "days": 60 },
+      { "name": "Sengoku", "rank": 4, "days": 180 },
+      { "name": "Perospero", "rank": 5, "days": 365 },
+      { "name": "Bepo", "rank": 6, "days": 730 },
+      { "name": "Tsuru", "rank": 7, "days": 1825 },
+      { "name": "Ulti", "rank": 8, "days": 3650 },
+      { "name": "Orochi", "rank": 9, "days": 7300 },
+      { "name": "Zoro", "rank": 10, "days": 14600 }
+    ],
+    "Sniper": [
+      { "name": "Yasopp", "rank": 1, "days": 1 },
+      { "name": "Van Augar", "rank": 2, "days": 30 },
+      { "name": "Kizaru", "rank": 3, "days": 60 },
+      { "name": "Katakuri", "rank": 4, "days": 180 },
+      { "name": "Izo", "rank": 5, "days": 365 },
+      { "name": "Usopp", "rank": 6, "days": 730 },
+      { "name": "Baby 5", "rank": 7, "days": 1825 },
+      { "name": "Fukuro", "rank": 8, "days": 3650 },
+      { "name": "Lassoo", "rank": 9, "days": 7300 },
+      { "name": "Zoro", "rank": 10, "days": 14600 }
+    ],
+    "Doctor": [
+      { "name": "Law", "rank": 1, "days": 1 },
+      { "name": "Marco", "rank": 2, "days": 30 },
+      { "name": "Chopper", "rank": 3, "days": 60 },
+      { "name": "Kureha", "rank": 4, "days": 180 },
+      { "name": "Crocus", "rank": 5, "days": 365 },
+      { "name": "Doc Q", "rank": 6, "days": 730 },
+      { "name": "Hogback", "rank": 7, "days": 1825 },
+      { "name": "Hiriluk", "rank": 8, "days": 3650 },
+      { "name": "Miyagi", "rank": 9, "days": 7300 },
+      { "name": "Kalifa", "rank": 10, "days": 14600 }
+    ],
+    "Shipwright": [
+      { "name": "Franky", "rank": 1, "days": 1 },
+      { "name": "Queen", "rank": 2, "days": 30 },
+      { "name": "Cracker", "rank": 3, "days": 60 },
+      { "name": "Kaku", "rank": 4, "days": 180 },
+      { "name": "Vegapunk", "rank": 5, "days": 365 },
+      { "name": "Tom", "rank": 6, "days": 730 },
+      { "name": "Iceburg", "rank": 7, "days": 1825 },
+      { "name": "Pizarro", "rank": 8, "days": 3650 },
+      { "name": "Usopp", "rank": 9, "days": 7300 },
+      { "name": "Luffy", "rank": 10, "days": 14600 }
+    ],
+    "Helmsman": [
+      { "name": "Jinbe", "rank": 1, "days": 1 },
+      { "name": "Killer", "rank": 2, "days": 30 },
+      { "name": "Burgess", "rank": 3, "days": 60 },
+      { "name": "Jack", "rank": 4, "days": 180 },
+      { "name": "Yamato", "rank": 5, "days": 365 },
+      { "name": "Senor Pink", "rank": 6, "days": 730 },
+      { "name": "Blueno", "rank": 7, "days": 1825 },
+      { "name": "Bellamy", "rank": 8, "days": 3650 },
+      { "name": "Brulee", "rank": 9, "days": 7300 },
+      { "name": "Helmeppo", "rank": 10, "days": 14600 }
+    ],
+   "Archeologist": [
+      { "name": "Oden", "rank": 1, "days": 1 },
+      { "name": "Vegapunk", "rank": 2, "days": 30 },
+      { "name": "Robin", "rank": 3, "days": 60 },
+      { "name": "Crocodile", "rank": 4, "days": 180 },
+      { "name": "Saul", "rank": 5, "days": 365 },
+      { "name": "Caesar", "rank": 6, "days": 730 },
+      { "name": "Judge", "rank": 7, "days": 1825 },
+      { "name": "Mont-d'or", "rank": 8, "days": 3650 },
+      { "name": "Galdino", "rank": 9, "days": 7300 },
+      { "name": "Spandam", "rank": 10, "days": 14600 }
+    ],
+    "Musician": [
+      { "name": "Uta", "rank": 1, "days": 1 },
+      { "name": "Apoo", "rank": 2, "days": 30 },
+      { "name": "Brook", "rank": 3, "days": 60 },
+      { "name": "Black Maria", "rank": 4, "days": 180 },
+      { "name": "Hiyori", "rank": 5, "days": 365 },
+      { "name": "Kumadori", "rank": 6, "days": 730 },
+      { "name": "Franky", "rank": 7, "days": 1825 },
+      { "name": "Jango", "rank": 8, "days": 3650 },
+      { "name": "Smoker", "rank": 9, "days": 7300 },
+      { "name": "Luffy", "rank": 10, "days": 14600 }
+    ]
+}

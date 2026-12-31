@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2BEC5CAB2F6C6AC500D0BCB8 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 2BEC5CAA2F6C6AC500D0BCB8 /* FirebaseAuth */; };
+		2BEC5CAD2F6C6AC500D0BCB8 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2BEC5CAC2F6C6AC500D0BCB8 /* FirebaseCore */; };
+		2BEC5CAF2F6C6AC500D0BCB8 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 2BEC5CAE2F6C6AC500D0BCB8 /* FirebaseFirestore */; };
+		2BEC5CB12F6C6AC500D0BCB8 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 2BEC5CB02F6C6AC500D0BCB8 /* FirebaseMessaging */; };
+		2BEC5CB32F6C6AC500D0BCB8 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 2BEC5CB22F6C6AC500D0BCB8 /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		2BEC5C912F6C5A9500D0BCB8 /* OP Games.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "OP Games.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +31,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2BEC5CB12F6C6AC500D0BCB8 /* FirebaseMessaging in Frameworks */,
+				2BEC5CAD2F6C6AC500D0BCB8 /* FirebaseCore in Frameworks */,
+				2BEC5CAB2F6C6AC500D0BCB8 /* FirebaseAuth in Frameworks */,
+				2BEC5CB32F6C6AC500D0BCB8 /* FirebaseStorage in Frameworks */,
+				2BEC5CAF2F6C6AC500D0BCB8 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +78,11 @@
 			);
 			name = "OP Games";
 			packageProductDependencies = (
+				2BEC5CAA2F6C6AC500D0BCB8 /* FirebaseAuth */,
+				2BEC5CAC2F6C6AC500D0BCB8 /* FirebaseCore */,
+				2BEC5CAE2F6C6AC500D0BCB8 /* FirebaseFirestore */,
+				2BEC5CB02F6C6AC500D0BCB8 /* FirebaseMessaging */,
+				2BEC5CB22F6C6AC500D0BCB8 /* FirebaseStorage */,
 			);
 			productName = "OP Games";
 			productReference = 2BEC5C912F6C5A9500D0BCB8 /* OP Games.app */;
@@ -94,6 +112,9 @@
 			);
 			mainGroup = 2BEC5C882F6C5A9500D0BCB8;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2BEC5CA92F6C6AC500D0BCB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 2BEC5C922F6C5A9500D0BCB8 /* Products */;
 			projectDirPath = "";
@@ -266,7 +287,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "JoshuaBalbi.OP-Games";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.JoshuaBalbi.OP-Games";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -294,7 +315,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "JoshuaBalbi.OP-Games";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.JoshuaBalbi.OP-Games";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -324,6 +345,45 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2BEC5CA92F6C6AC500D0BCB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.11.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2BEC5CAA2F6C6AC500D0BCB8 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2BEC5CA92F6C6AC500D0BCB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		2BEC5CAC2F6C6AC500D0BCB8 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2BEC5CA92F6C6AC500D0BCB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		2BEC5CAE2F6C6AC500D0BCB8 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2BEC5CA92F6C6AC500D0BCB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		2BEC5CB02F6C6AC500D0BCB8 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2BEC5CA92F6C6AC500D0BCB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		2BEC5CB22F6C6AC500D0BCB8 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2BEC5CA92F6C6AC500D0BCB8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 2BEC5C892F6C5A9500D0BCB8 /* Project object */;
 }

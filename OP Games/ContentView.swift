@@ -5,20 +5,19 @@
 //  Created by Diego Balbi on 3/19/26.
 //
 
+
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
-}
+    @EnvironmentObject var authVM: AuthViewModel
 
-#Preview {
-    ContentView()
+    var body: some View {
+        Group {
+            if authVM.isLoggedIn {
+                HomeView() // Replace with your real main app view
+            } else {
+                LoginView() 
+            }
+        }
+    }
 }
